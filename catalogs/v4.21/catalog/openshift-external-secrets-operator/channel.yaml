@@ -49,6 +49,9 @@ entries:
 - name: openshift-external-secrets-operator.v1.2.1
   replaces: openshift-external-secrets-operator.v1.2.0
   skipRange: '>=1.1.0 <1.2.1'
+- name: openshift-external-secrets-operator.v1.2.2
+  replaces: openshift-external-secrets-operator.v1.2.1
+  skipRange: '>=1.1.0 <1.2.2'
 name: stable-v1.2
 package: openshift-external-secrets-operator
 schema: olm.channel
