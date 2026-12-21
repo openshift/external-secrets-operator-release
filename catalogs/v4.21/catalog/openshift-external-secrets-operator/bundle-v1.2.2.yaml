@@ -1,5 +1,5 @@
 ---
-image: registry.stage.redhat.io/external-secrets-operator/external-secrets-operator-bundle@sha256:6a6f41193502d38eaf199dd0f724fc4272e6f18de87d06198a639ab2d27ff190
+image: registry.redhat.io/external-secrets-operator/external-secrets-operator-bundle@sha256:1b98c960c32fc52ac39f003c141b08afce76f66457a00b3364f8283faaa4c65e
 name: openshift-external-secrets-operator.v1.2.2
 package: openshift-external-secrets-operator
 properties:
@@ -367,8 +367,8 @@ properties:
       capabilities: Basic Install
       categories: Security
       console.openshift.io/disable-operand-delete: "true"
-      containerImage: registry.stage.redhat.io/external-secrets-operator/external-secrets-operator-rhel9@sha256:5ceee51ec825b35109654dc6878d2a8965bddbde8662ac6ff023407c0b3352bb
-      createdAt: 2026-12-19T04:09:52
+      containerImage: registry.redhat.io/external-secrets-operator/external-secrets-operator-rhel9@sha256:5ceee51ec825b35109654dc6878d2a8965bddbde8662ac6ff023407c0b3352bb
+      createdAt: 2026-12-21T14:33:39
       features.operators.openshift.io/cnf: "false"
       features.operators.openshift.io/cni: "false"
       features.operators.openshift.io/csi: "false"
@@ -594,12 +594,12 @@ properties:
     provider:
       name: Red Hat, Inc.
 relatedImages:
-- image: registry.stage.redhat.io/external-secrets-operator/bitwarden-sdk-server-rhel9@sha256:c8148f0421bf97aed23d50990082429dbe7e90bd81bf90134e7807d1e5be8ffc
+- image: registry.redhat.io/external-secrets-operator/bitwarden-sdk-server-rhel9@sha256:c8148f0421bf97aed23d50990082429dbe7e90bd81bf90134e7807d1e5be8ffc
   name: bitwarden-sdk-server
-- image: registry.stage.redhat.io/external-secrets-operator/external-secrets-operator-bundle@sha256:6a6f41193502d38eaf199dd0f724fc4272e6f18de87d06198a639ab2d27ff190
+- image: registry.redhat.io/external-secrets-operator/external-secrets-operator-bundle@sha256:1b98c960c32fc52ac39f003c141b08afce76f66457a00b3364f8283faaa4c65e
   name: ""
-- image: registry.stage.redhat.io/external-secrets-operator/external-secrets-operator-rhel9@sha256:5ceee51ec825b35109654dc6878d2a8965bddbde8662ac6ff023407c0b3352bb
+- image: registry.redhat.io/external-secrets-operator/external-secrets-operator-rhel9@sha256:5ceee51ec825b35109654dc6878d2a8965bddbde8662ac6ff023407c0b3352bb
   name: ""
-- image: registry.stage.redhat.io/external-secrets-operator/external-secrets-rhel9@sha256:0ee2c4fb01d29e8f870ff1e2c94b05160453c6375ef59792ad69eb635e4ba1e4
+- image: registry.redhat.io/external-secrets-operator/external-secrets-rhel9@sha256:0ee2c4fb01d29e8f870ff1e2c94b05160453c6375ef59792ad69eb635e4ba1e4
   name: external-secrets
 schema: olm.bundle
