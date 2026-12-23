@@ -4,7 +4,7 @@
 # OPM uses version + per-arch SHA256 checksums verified with sha256sum.
 # Renovate updates container images for major/minor versions only (see renovate.json).
 
-export SHELLCHECK_IMAGE="docker.io/koalaman/shellcheck:v0.11.0@sha256:61862eba1fcf09a484ebcc6feea46f1782532571a34ed51fedf90dd25f925a8d"
+export SHELLCHECK_IMAGE="docker.io/koalaman/shellcheck:v0.12.0@sha256:58f379f5dc85dd049c9795f66706745f7cf9c8638f5149f4a5b87c0d42de4149"
 export HADOLINT_IMAGE="ghcr.io/hadolint/hadolint:v2.15.0@sha256:78cefa24d67e95cac4cdc388652068d0be545bd2926fcbec6f95c1a751d5da32"
 export RENOVATE_IMAGE="ghcr.io/renovatebot/renovate:45.17.1@sha256:036709d766e66f91e64e20dceea946bcdfc80db3236c19efadaa3ff4cfb40194"
 export SKOPEO_IMAGE="registry.access.redhat.com/ubi9/skopeo:9.9-1794502762@sha256:24e66022e612648bb214488acdbd4abe7c8d203f8d7d45a5d6915052818cb66d"
